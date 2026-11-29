@@ -116,7 +116,7 @@ binds {
     Mod+Shift+Equal                     { set-window-height "+10%"; }
 
     // ─── Modes ───
-    Mod+T                               { toggle-window-floating; }
+    Mod+V                               { toggle-window-floating; }
     Mod+SHIFT+F                         { fullscreen-window; }
     Mod+CTRL+F                          { maximize-window-to-edges; }
     Mod+W                               { toggle-column-tabbed-display; }
@@ -135,4 +135,7 @@ binds {
     Mod+Shift+M                         { quit; } // Also quits Niri
     Mod+Shift+P                         { power-off-monitors; } // Turn off screens (useful for OLED or privacy)
     Mod+O                               repeat=false { toggle-overview; }
+
+    // ─── Hyprpicker ───
+    Mod+Shift+C                         { spawn-sh "niri msg pick-color | grep -oE '#[0-9a-fA-F]{6}' | wl-copy"; }
 }
