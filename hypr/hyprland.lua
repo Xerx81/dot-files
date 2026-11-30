@@ -12,4 +12,4 @@ require("conf.windows")
 require("conf.misc")
 
 -- This loads Noctalia-generated Hyprland colors.
-dofile("/home/yuvraj/.config/hypr/noctalia/noctalia-colors.lua")
+dofile("/home/xerx/.config/hypr/noctalia/noctalia-colors.lua")

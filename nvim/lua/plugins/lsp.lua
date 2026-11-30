@@ -29,6 +29,7 @@ return {
                 "ast_grep",
                 "clangd",
                 "lua_ls",
+                "pyright"
             },
             handlers = {
                 function(server_name) -- default handler (optional)
@@ -73,7 +74,7 @@ return {
                         capabilities = capabilities,
                         filetypes = {"python"},
                         root_dir = function()
-                            return "home/yuvraj/"
+                            return "home/xerx/"
                         end
                     }
                 end,
