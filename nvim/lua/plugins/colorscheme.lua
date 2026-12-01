@@ -1,7 +1,7 @@
 return {
 	{
-        "rose-pine/neovim", name = "rose-pine",
-        -- "ellisonleao/gruvbox.nvim",
+        -- "rose-pine/neovim", name = "rose-pine",
+        "ellisonleao/gruvbox.nvim",
         -- "folke/tokyonight.nvim",
         -- "Mofiqul/dracula.nvim",
         -- "catppuccin/nvim", name = "catppuccin",
@@ -22,7 +22,7 @@ return {
             -- })
 
 			-- load the colorscheme here
-			vim.cmd([[colorscheme rose-pine]])
+			vim.cmd([[colorscheme gruvbox]])
 
 			vim.api.nvim_set_hl( 0, "Normal", { bg = "none"})
 			vim.api.nvim_set_hl( 0, "NormalFloat", { bg = "none"})
